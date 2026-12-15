@@ -59,3 +59,9 @@ missingness, and never replaces missing covariates with zero.
 ## Study-level data scope
 
 The cleaned HF files contain 51,331 non-Mayo studies. All 14,199 Mayo study rows have been removed from the three activation matrices, outcome labels and survival labels. Aggregate Mayo associations are retained; their underlying study-level data are not distributed. Superseded Mayo-containing study-level files have been removed from HF storage and their old download URLs are blocked. Historical commit metadata can remain visible.
+
+## License
+
+The software and accompanying documentation in this repository are released under the [MIT License](LICENSE), which permits commercial use, modification and redistribution subject to its terms.
+
+This software licence does not license the clinical source data or the datasets accessed or linked by the code, including study-level files and aggregate association releases. Those materials retain their own terms. Third-party software, models and clinical images retain their respective licences and access conditions.
