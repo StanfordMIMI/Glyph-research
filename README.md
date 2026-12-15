@@ -64,4 +64,4 @@ The cleaned HF files contain 51,331 non-Mayo studies. All 14,199 Mayo study rows
 
 The software and accompanying documentation in this repository are released under the [MIT License](LICENSE), which permits commercial use, modification and redistribution subject to its terms.
 
-This software licence does not license the clinical source data or the datasets accessed or linked by the code, including study-level files and aggregate association releases. Those materials retain their own terms. Third-party software, models and clinical images retain their respective licences and access conditions.
+The [released derived research data](https://huggingface.co/datasets/RobbieHolland/Glyph-research), including concept activations, outcome labels and aggregate association tables, are licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This does not grant access or rights to the original clinical images, reports or EHR data used to produce the release. Third-party software, models and clinical images retain their respective licences and access conditions.
